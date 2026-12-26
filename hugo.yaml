@@ -3,6 +3,7 @@ baseURL: "https://zhyclouds.github.io/"
 title: "张颢宇的博客"
 theme: PaperMod
 locale: "zh-Hans-CN"
+hasCJKLanguage: true
 defaultContentLanguage: "zh-cn"
 paginate: 6
 enableRobotsTXT: true
