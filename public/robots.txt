@@ -1,3 +1,0 @@
-User-agent: *
-Disallow:
-Sitemap: https://zhyclouds.github.io/sitemap.xml
