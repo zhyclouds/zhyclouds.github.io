@@ -7,6 +7,7 @@ defaultContentLanguage: "zh-cn"
 paginate: 6
 enableRobotsTXT: true
 enableEmoji: true
+canonifyURLs: true
 
 # 构建
 buildDrafts: false
@@ -27,7 +28,7 @@ params:
   author: "张颢宇"
   description: "笔记、技术分享"
   keywords: ["博客","Hugo","PaperMod"]
-  defaultTheme: auto # auto / light / dark
+  defaultTheme: auto
   disableThemeToggle: false
 
   ShowReadingTime: true
@@ -60,19 +61,19 @@ params:
 menu:
   main:
     - name: 首页
-      url: /
+      pageRef: /
       weight: 1
     - name: 文章
-      url: /posts/
+      pageRef: /posts
       weight: 2
     - name: 标签
-      url: /tags/
+      pageRef: /tags
       weight: 3
     - name: 归档
-      url: /archives/
+      pageRef: /archives
       weight: 4
     - name: 关于
-      url: /about/
+      pageRef: /about
       weight: 5
 
 # 输出
@@ -80,5 +81,5 @@ outputs:
   home:
     - HTML
     - RSS
-    - JSON # 用于搜索
+    - JSON
 
